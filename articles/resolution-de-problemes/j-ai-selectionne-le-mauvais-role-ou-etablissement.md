@@ -5,7 +5,7 @@ state: published
 collections: [resolution-de-problemes]
 intercom_us_id: "13635302"
 intercom_us_url: "https://intercom.help/bacastages/fr/articles/13635302-j-ai-selectionne-le-mauvais-role-ou-le-mauvais-etablissement"
-intercom_us_updated_at: 1790851019
+intercom_us_updated_at: 1798056495
 ---
 ## Objectif
 
@@ -39,7 +39,7 @@ Pour savoir si votre rôle est le bon, voici ce que propose réellement l'écran
 - **Compte Inscription** (*Collège, Lycée, CIO, 3 PM, etc.*) : inscrire un élève ou valider une préinscription
 - **Lycée** : gérer les offres et suivre les mini-stages de son lycée
 - **Autre structure** : gérer une structure éducative et ses mini-stages
-- **Élève**, marqué **« Bientôt »** : ce profil ne se crée pas encore
+- **Élève** : trouver un mini-stage et se préinscrire soi-même. Une adresse e-mail personnelle convient
 
 > **Le choix « Lycée » ouvre un second écran**, intitulé **« Votre rôle au lycée »**, avec trois fonctions : **Professeur encadrant**, **Vie scolaire – Accueil**, et **DDF, ATDDF, BDE, Personnel de direction**.
 
@@ -118,7 +118,7 @@ Déconnectez-vous puis reconnectez-vous : votre nouveau rôle ne s'applique qu'�
 
 Votre profil affiche le bon établissement, et les rubriques de la barre de gauche correspondent à votre fonction.
 
-> **Si vous n'avez encore rien saisi dans Bacastages**, créer un nouveau compte avec le bon profil est souvent plus rapide que d'attendre une correction de rôle.
+> **Si vous n'avez encore rien saisi dans Bacastages**, créer un nouveau compte avec le bon profil est souvent plus rapide que d'attendre une correction de rôle. Il vous faut alors **une autre adresse e-mail** : une adresse ne sert qu'à un seul compte.
 
 ---
 

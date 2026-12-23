@@ -16,14 +16,12 @@ await withPublicPage(ARTICLE, async ({ page, shoot }) => {
   await page.goto(BASE_URL);
   await settle(page);
   await shoot.screen('1-creer-un-compte-gratuit', [
-    [1, page.getByRole('link', { name: 'Créer un compte gratuit' }).first()],
+    [1, page.getByRole('link', { name: 'Créer un compte', exact: true }).first()],
   ]);
 
   await page.goto(`${BASE_URL}/signup`);
   await settle(page);
   const famille = page.getByText('Préinscrivez votre enfant à un mini-stage et suivez son parcours');
-  // La carte « Élève » porte la mention « Bientôt » : l'article prévient qu'elle n'ouvre
-  // aucun parcours, et la capture doit la laisser voir.
   await shoot.screen('2-choisir-la-carte-une-famille', [[2, famille]]);
 
   await famille.click();
