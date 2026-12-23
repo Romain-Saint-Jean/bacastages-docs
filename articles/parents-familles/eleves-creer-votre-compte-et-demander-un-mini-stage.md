@@ -5,7 +5,7 @@ state: published
 collections: [parents-familles]
 intercom_us_id: "19249002"
 intercom_us_url: "https://intercom.help/bacastages/fr/articles/19249002-eleves-creer-votre-compte-et-demander-un-mini-stage"
-intercom_us_updated_at: 1798056493
+intercom_us_updated_at: 1798057487
 ---
 ## Objectif
 

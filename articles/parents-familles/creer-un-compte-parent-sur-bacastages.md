@@ -5,7 +5,7 @@ state: published
 collections: [parents-familles]
 intercom_us_id: "13635203"
 intercom_us_url: "https://intercom.help/bacastages/fr/articles/13635203-creer-un-compte-famille-sur-bacastages"
-intercom_us_updated_at: 1798056492
+intercom_us_updated_at: 1798057483
 ---
 ## Objectif
 
