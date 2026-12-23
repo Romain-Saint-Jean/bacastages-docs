@@ -5,7 +5,7 @@ state: published
 collections: [parents-familles]
 intercom_us_id: "13635203"
 intercom_us_url: "https://intercom.help/bacastages/fr/articles/13635203-creer-un-compte-famille-sur-bacastages"
-intercom_us_updated_at: 1792614579
+intercom_us_updated_at: 1798056492
 ---
 ## Objectif
 
@@ -28,9 +28,9 @@ Sur **bacastages.fr**, cliquez sur **« Créer un compte gratuit »**.
 
 L'écran **« Étape 1 sur 3 · Votre profil »** propose plusieurs cartes de profil. Prenez **« Une famille »** : *« Préinscrivez votre enfant à un mini-stage et suivez son parcours. »*
 
-> **La carte « Élève » porte la mention « Bientôt »** et n'ouvre pas de parcours : un élève ne peut pas encore créer son propre compte. C'est bien depuis votre compte famille que se font les demandes.
+> **Votre enfant peut aussi créer son propre compte**, avec la carte **« Élève »**, et envoyer lui-même ses demandes : voyez **« Élèves : créer votre compte et demander un mini-stage »**. La capture ci-dessous montre encore cette carte grisée ; elle est désormais ouverte.
 
-![Les cinq cartes de profil, dont celle d'une famille en tête et celle d'un élève grisée en bas](../../assets/parents-familles/creer-un-compte-parent-sur-bacastages/2-choisir-la-carte-une-famille.png)
+![Les cinq cartes de profil, dont celle d'une famille en tête](../../assets/parents-familles/creer-un-compte-parent-sur-bacastages/2-choisir-la-carte-une-famille.png)
 
 ---
 
