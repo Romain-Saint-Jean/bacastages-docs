@@ -26,7 +26,8 @@ const DEMO_PASSWORD = 'Demo-Bacastages-2026';
 const MAX_WIDTH = 1400;
 const HIGHLIGHT = '#F97316';
 
-// Outils de développement qui n'existent pas en production, et transitions qui
+// Outils de développement qui n'existent pas en production, bannière de cookies
+// (tarteaucitron) que le lecteur a déjà fermée, et transitions qui
 // figeraient une capture à mi-course.
 //
 // Les **animations**, elles, ne sont plus coupées ici : le produit s'en sert pour
@@ -38,6 +39,7 @@ const HIGHLIGHT = '#F97316';
 // force `opacity: 1` sur ces blocs. Suivre le produit plutôt que le doubler.
 const HIDDEN_CSS = `
   nextjs-portal,
+  #tarteaucitronRoot,
   .tsqd-open-btn-container,
   .fixed:has(> button[aria-label^="Intercom placeholder"]) { display: none !important; }
   *, *::before, *::after {
@@ -61,7 +63,10 @@ async function browse(article, scenario, { account, onboarding = 'collapsed', he
   // Sous Linux, Chromium lit sa langue dans `LANGUAGE`, et seul le Chromium complet
   // l'applique : le shell headless par défaut reste en anglais malgré les mêmes réglages.
   const browser = await chromium.launch({
-    channel: 'chromium',
+    // Un Chromium déjà installé, quand Playwright ne sait pas télécharger le sien.
+    ...(process.env.CAPTURES_CHROMIUM
+      ? { executablePath: process.env.CAPTURES_CHROMIUM }
+      : { channel: 'chromium' }),
     args: ['--lang=fr-FR'],
     env: { ...process.env, LANG: 'fr_FR.UTF-8', LANGUAGE: 'fr' },
   });
